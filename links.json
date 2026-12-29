@@ -5,47 +5,40 @@
     "avatar": "avatar.jpg"
   },
   "socials": [
-    {
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/@offdutybrewer"
-    },
-    {
-      "platform": "instagram",
-      "url": "https://www.instagram.com/offdutybrewer/"
-    },
-    {
-      "platform": "youtube",
-      "url": "https://www.youtube.com/@offdutybrewer/shorts"
-    },
-    {
-      "platform": "threads",
-      "url": "https://www.threads.net/@offdutybrewer"
-    }
+    { "platform": "instagram", "url": "https://instagram.com/offdutybrewer" },
+    { "platform": "tiktok", "url": "https://tiktok.com/@offdutybrewer" },
+    { "platform": "youtube", "url": "https://youtube.com/@offdutybrewer" },
+    { "platform": "threads", "url": "https://threads.net/@offdutybrewer" }
   ],
   "links": [
     {
-      "title": "Espresso Dial-In Log",
-      "url": "https://tgars-ux.github.io/espresso-dial-in-log/",
+      "title": "1. Vesper Electric Portable Grinder",
+      "url": "https://vt.tokopedia.com/t/ZS9mANAn5uAgW-TijJE/",
       "thumbnail": ""
     },
     {
-      "title": "Katalog Alat & Biji Kopi (Shopee)",
-      "url": "https://shopee.co.id/",
+      "title": "2. Vesper Velxo 58mm Espresso Machine",
+      "url": "https://s.shopee.co.id/2BHbg2rtwh",
       "thumbnail": ""
     },
     {
-      "title": "Mesin Kopi Rumahan",
-      "url": "#",
+      "title": "3. WDT Tool",
+      "url": "https://vt.tokopedia.com/t/ZS9mAF8A1tGyg-GhSl9/",
       "thumbnail": ""
     },
     {
-      "title": "Puck Screen & Aksesoris Espresso",
-      "url": "#",
+      "title": "4. Bar Mat Rubber Anti Slip",
+      "url": "https://vt.tokopedia.com/t/ZS9mAFM8j5YCK-uYjYQ/",
       "thumbnail": ""
     },
     {
-      "title": "Grinder & Timbangan Kopi",
-      "url": "#",
+      "title": "5. Air Blower Silicone (Pembersih Grinder)",
+      "url": "https://vt.tokopedia.com/t/ZS9mAFkqQG417-SMLXH/",
+      "thumbnail": ""
+    },
+    {
+      "title": "6. Gelas Takar Espresso 60ml (Square)",
+      "url": "https://vt.tokopedia.com/t/ZS9mAFr63HBbW-kszcA/",
       "thumbnail": ""
     }
   ]
