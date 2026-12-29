@@ -1,13 +1,3 @@
-const COFFEE_FALLBACK_SVG = `
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-    <path d="M17 8h1a4 4 0 1 1 0 8h-1"></path>
-    <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"></path>
-    <line x1="6" y1="2" x2="6" y2="4"></line>
-    <line x1="10" y1="2" x2="10" y2="4"></line>
-    <line x1="14" y1="2" x2="14" y2="4"></line>
-  </svg>
-`;
-
 const ARROW_SVG = `
   <svg class="link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
     <line x1="7" y1="17" x2="17" y2="7"></line>
@@ -22,27 +12,6 @@ function escapeHTML(str = '') {
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;')
     .replace(/'/g, '&#39;');
-}
-
-function attachAvatarFallback() {
-  const img = document.getElementById('avatar-img');
-  const container = document.getElementById('avatar-container');
-  if (!img || !container) return;
-
-  const showFallback = () => {
-    container.innerHTML = `
-      <div class="avatar-fallback" aria-label="OB">
-        ${COFFEE_FALLBACK_SVG}
-        <span>OB</span>
-      </div>
-    `;
-  };
-
-  img.addEventListener('error', showFallback);
-
-  if (img.complete && img.naturalWidth === 0) {
-    showFallback();
-  }
 }
 
 function renderLinks(links) {
@@ -79,26 +48,32 @@ function renderLinks(links) {
 }
 
 async function init() {
-  attachAvatarFallback();
-
   const list = document.getElementById('links-list');
   if (!list) return;
 
   try {
-    const response = await fetch('links.json', { cache: 'no-cache' });
+    const response = await fetch('./links.json?v=3', { cache: 'no-store' });
     if (!response.ok) {
-      throw new Error(`HTTP ${response.status}`);
+      throw new Error(`HTTP ${response.status} while fetching ./links.json`);
     }
-    const links = await response.json();
+    const data = await response.json();
+    const links = Array.isArray(data) ? data : [];
+    if (!Array.isArray(data)) {
+      console.warn('Expected links.json to be a JSON array, received:', typeof data);
+    }
     renderLinks(links);
   } catch (err) {
-    console.error('Failed to load links.json:', err);
+    console.error('Failed to load ./links.json:', err);
     list.innerHTML = `
       <p class="status-message">
-        Gagal memuat <code>links.json</code>. Pastikan halaman dijalankan melalui web server atau GitHub Pages.
+        Gagal memuat daftar tautan dari <code>links.json</code>. Silakan muat ulang halaman.
       </p>
     `;
   }
 }
 
-document.addEventListener('DOMContentLoaded', init);
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', init);
+} else {
+  init();
+}

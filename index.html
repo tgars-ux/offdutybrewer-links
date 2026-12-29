@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Off-Duty Brewer (@offdutybrewer)</title>
+  <title>Egar | Off-Duty Brewer (@offdutybrewer)</title>
   <meta
     name="description"
     content="Home espresso, latte art journey, & honest gear recs by @offdutybrewer."
@@ -22,23 +22,35 @@
     rel="stylesheet"
   />
 
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="./style.css?v=3" />
 </head>
 <body>
   <main class="container">
     <header class="profile">
       <div class="avatar-wrap">
         <div class="avatar-inner" id="avatar-container">
+          <div class="avatar-fallback" aria-label="OB">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M17 8h1a4 4 0 1 1 0 8h-1"></path>
+              <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"></path>
+              <line x1="6" y1="2" x2="6" y2="4"></line>
+              <line x1="10" y1="2" x2="10" y2="4"></line>
+              <line x1="14" y1="2" x2="14" y2="4"></line>
+            </svg>
+            <span>OB</span>
+          </div>
           <img
-            src="avatar.jpg"
-            alt="Off-Duty Brewer"
+            src="./avatar.jpg"
+            alt=""
             class="avatar-img"
             id="avatar-img"
+            onload="this.classList.add('is-loaded')"
+            onerror="this.remove()"
           />
         </div>
       </div>
       <div class="profile-text">
-        <h1 class="profile-name">Off-Duty Brewer</h1>
+        <h1 class="profile-name">Egar | Off-Duty Brewer</h1>
         <p class="profile-bio">
           Home espresso, latte art journey, &amp; honest gear recs.
         </p>
@@ -56,6 +68,6 @@
     <footer class="footer">© 2026 @offdutybrewer</footer>
   </main>
 
-  <script src="app.js" defer></script>
+  <script src="./app.js?v=3" defer></script>
 </body>
 </html>
