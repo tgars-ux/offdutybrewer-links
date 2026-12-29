@@ -1,32 +1,52 @@
-[
-  {
-    "number": 1,
-    "title": "Instagram",
-    "url": "https://www.instagram.com/offdutybrewer/"
+{
+  "profile": {
+    "name": "@offdutybrewer",
+    "bio": "Home espresso, latte art journey, & honest gear recs.",
+    "avatar": "avatar.jpg"
   },
-  {
-    "number": 2,
-    "title": "TikTok",
-    "url": "https://www.tiktok.com/@offdutybrewer"
-  },
-  {
-    "number": 3,
-    "title": "YouTube Shorts",
-    "url": "https://www.youtube.com/@offdutybrewer/shorts"
-  },
-  {
-    "number": 4,
-    "title": "Threads",
-    "url": "https://www.threads.net/@offdutybrewer"
-  },
-  {
-    "number": 5,
-    "title": "Espresso Dial-In Log",
-    "url": "https://tgars-ux.github.io/espresso-dial-in-log/"
-  },
-  {
-    "number": 6,
-    "title": "Example: Gear & Beans List",
-    "url": "#"
-  }
-]
+  "socials": [
+    {
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@offdutybrewer"
+    },
+    {
+      "platform": "instagram",
+      "url": "https://www.instagram.com/offdutybrewer/"
+    },
+    {
+      "platform": "youtube",
+      "url": "https://www.youtube.com/@offdutybrewer/shorts"
+    },
+    {
+      "platform": "threads",
+      "url": "https://www.threads.net/@offdutybrewer"
+    }
+  ],
+  "links": [
+    {
+      "title": "Espresso Dial-In Log",
+      "url": "https://tgars-ux.github.io/espresso-dial-in-log/",
+      "thumbnail": ""
+    },
+    {
+      "title": "Katalog Alat & Biji Kopi (Shopee)",
+      "url": "https://shopee.co.id/",
+      "thumbnail": ""
+    },
+    {
+      "title": "Mesin Kopi Rumahan",
+      "url": "#",
+      "thumbnail": ""
+    },
+    {
+      "title": "Puck Screen & Aksesoris Espresso",
+      "url": "#",
+      "thumbnail": ""
+    },
+    {
+      "title": "Grinder & Timbangan Kopi",
+      "url": "#",
+      "thumbnail": ""
+    }
+  ]
+}

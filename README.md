@@ -1,44 +1,25 @@
 # @offdutybrewer — Link-in-Bio
 
-A clean, minimalist Linktree-style link-in-bio page for **Off-Duty Brewer**, built with pure HTML, CSS, and vanilla JavaScript for **GitHub Pages**.
+A clean, dark minimal Linktree-style page for **@offdutybrewer**, built with pure HTML, CSS, and vanilla JavaScript for **GitHub Pages**.
 
 ## Files
 
-- `index.html` — Header (avatar, name, bio), links container, and footer
-- `style.css` — Warm dark coffee theme and `440px` mobile-first layout
-- `app.js` — Fetches `links.json`, renders numbered link buttons, and handles `avatar.jpg` fallback
-- `links.json` — Flat array of numbered links
+- `index.html` — Header (avatar, `@offdutybrewer`, bio, social icon row), links container, and footer
+- `style.css` — Warm dark espresso theme (`#161412`, `#231f1c`, `#f4efe6`, `#c88a55`)
+- `app.js` — Fetches `links.json` (`?v=4`) and renders the profile, social icon row, and link buttons
+- `links.json` — Simple config for `profile`, `socials`, and `links`
 
 ## How to Swap `avatar.jpg`
 
 1. Prepare a square image (recommended `400×400` px or larger, `.jpg` format).
 2. Save it in the root folder as `avatar.jpg` (next to `index.html`).
-3. If `avatar.jpg` is not present yet, the page automatically displays a coffee-cup + `OB` monogram fallback.
+3. If `avatar.jpg` is missing, the page displays a clean `OB` monogram fallback.
 
 ## How to Edit `links.json`
 
-`links.json` is a flat array of objects. Each item has:
-
-- `number` — Display number (optional; auto-numbers `1, 2, 3, ...` if omitted)
-- `title` — Short button label
-- `url` — Destination URL (opens in a new tab)
-
-Example:
-
-```json
-[
-  {
-    "number": 1,
-    "title": "Instagram",
-    "url": "https://www.instagram.com/offdutybrewer/"
-  },
-  {
-    "number": 2,
-    "title": "Katalog Alat Kopi",
-    "url": "https://shopee.co.id/"
-  }
-]
-```
+- **`profile`**: `{ "name", "bio", "avatar" }`
+- **`socials`**: Array of `{ "platform", "url" }` (`tiktok`, `instagram`, `youtube`, `threads`)
+- **`links`**: Flat array of `{ "title", "url", "thumbnail" }`. Leave `"thumbnail": ""` for centered text-only buttons, or provide a relative/image URL for a small square thumbnail on the left.
 
 ## Deploying to GitHub Pages
 
