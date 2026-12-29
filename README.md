@@ -1,13 +1,13 @@
 # @offdutybrewer — Link-in-Bio
 
-A fast, zero-build single-page link-in-bio web app for **Egar | Off-Duty Brewer**, built with pure HTML, CSS, and vanilla JavaScript for **GitHub Pages**.
+A clean, minimalist Linktree-style link-in-bio page for **Off-Duty Brewer**, built with pure HTML, CSS, and vanilla JavaScript for **GitHub Pages**.
 
 ## Files
 
-- `index.html` — Page shell and Google Fonts (`Inter`)
-- `style.css` — Warm dark coffee theme and mobile-first (`440px`) layout
-- `app.js` — Loads `links.json`, renders sections, and handles `avatar.jpg` fallback
-- `links.json` — All profile details, social links, tools, and gear affiliate items
+- `index.html` — Header (avatar, name, bio), links container, and footer
+- `style.css` — Warm dark coffee theme and `440px` mobile-first layout
+- `app.js` — Fetches `links.json`, renders numbered link buttons, and handles `avatar.jpg` fallback
+- `links.json` — Flat array of numbered links
 
 ## How to Swap `avatar.jpg`
 
@@ -17,23 +17,35 @@ A fast, zero-build single-page link-in-bio web app for **Egar | Off-Duty Brewer*
 
 ## How to Edit `links.json`
 
-Open `links.json` and update any field without touching HTML or CSS:
+`links.json` is a flat array of objects. Each item has:
 
-- **`profile`**: Update `name`, `bio`, `initials`, or `avatar` filename.
-- **`featured`**: Update the top highlighted Shopee CTA `title`, `subtitle`, and `url`.
-- **`socials`**: Add, edit, or reorder social links (`instagram`, `tiktok`, `youtube`, `threads`).
-- **`tools`**: Update the `url` to point to your live Espresso Dial-In Log GitHub Pages site.
-- **`gear`**: Replace `"url": "#"` with your Shopee affiliate links, or add/remove gear items. Items with `"url": "#"` stay non-navigating until you add an `https://...` URL.
+- `number` — Display number (optional; auto-numbers `1, 2, 3, ...` if omitted)
+- `title` — Short button label
+- `url` — Destination URL (opens in a new tab)
+
+Example:
+
+```json
+[
+  {
+    "number": 1,
+    "title": "Instagram",
+    "url": "https://www.instagram.com/offdutybrewer/"
+  },
+  {
+    "number": 2,
+    "title": "Katalog Alat Kopi",
+    "url": "https://shopee.co.id/"
+  }
+]
+```
 
 ## Deploying to GitHub Pages
 
-1. Push these files to the `main` branch of a GitHub repository.
-2. In your repository on GitHub, go to **Settings → Pages**.
-3. Under **Build and deployment**, set **Source** to **Deploy from a branch**, select **`main`** and **`/ (root)`**, then save.
+1. Push to the `main` branch of `tgars-ux/offdutybrewer-links`.
+2. Go to **Settings → Pages** and select **Deploy from a branch** → **`main`** → **`/ (root)`**.
 
 ## Local Preview
-
-Because browsers block `fetch('links.json')` over `file://`, preview locally with a simple HTTP server:
 
 ```bash
 python3 -m http.server 8080

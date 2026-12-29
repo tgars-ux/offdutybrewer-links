@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Egar | Off-Duty Brewer (@offdutybrewer)</title>
+  <title>Off-Duty Brewer (@offdutybrewer)</title>
   <meta
     name="description"
     content="Home espresso, latte art journey, & honest gear recs by @offdutybrewer."
@@ -15,7 +15,6 @@
     href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23c88a55' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M17 8h1a4 4 0 1 1 0 8h-1'/%3E%3Cpath d='M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z'/%3E%3Cline x1='6' y1='2' x2='6' y2='4'/%3E%3Cline x1='10' y1='2' x2='10' y2='4'/%3E%3Cline x1='14' y1='2' x2='14' y2='4'/%3E%3C/svg%3E"
   />
 
-  <!-- Google Fonts: Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -26,12 +25,35 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <main class="container" id="app">
-    <noscript>
-      <p class="status-message">
-        Aktifkan JavaScript untuk menampilkan daftar tautan @offdutybrewer.
-      </p>
-    </noscript>
+  <main class="container">
+    <header class="profile">
+      <div class="avatar-wrap">
+        <div class="avatar-inner" id="avatar-container">
+          <img
+            src="avatar.jpg"
+            alt="Off-Duty Brewer"
+            class="avatar-img"
+            id="avatar-img"
+          />
+        </div>
+      </div>
+      <div class="profile-text">
+        <h1 class="profile-name">Off-Duty Brewer</h1>
+        <p class="profile-bio">
+          Home espresso, latte art journey, &amp; honest gear recs.
+        </p>
+      </div>
+    </header>
+
+    <nav class="links-list" id="links-list" aria-label="Links">
+      <noscript>
+        <p class="status-message">
+          Aktifkan JavaScript untuk menampilkan daftar tautan @offdutybrewer.
+        </p>
+      </noscript>
+    </nav>
+
+    <footer class="footer">© 2026 @offdutybrewer</footer>
   </main>
 
   <script src="app.js" defer></script>
