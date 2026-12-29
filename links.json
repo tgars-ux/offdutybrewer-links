@@ -1,0 +1,79 @@
+{
+  "profile": {
+    "avatar": "avatar.jpg",
+    "initials": "OB",
+    "name": "Egar | Off-Duty Brewer",
+    "handle": "@offdutybrewer",
+    "bio": "Home espresso, latte art journey, & honest gear recs."
+  },
+  "featured": {
+    "title": "Katalog Alat & Biji Kopi (Shopee)",
+    "subtitle": "Koleksi alat seduh & biji kopi pilihan",
+    "url": "https://shopee.co.id/",
+    "icon": "bag"
+  },
+  "socials": [
+    {
+      "name": "Instagram",
+      "handle": "@offdutybrewer",
+      "url": "https://www.instagram.com/offdutybrewer/",
+      "icon": "instagram"
+    },
+    {
+      "name": "TikTok",
+      "handle": "@offdutybrewer",
+      "url": "https://www.tiktok.com/@offdutybrewer",
+      "icon": "tiktok"
+    },
+    {
+      "name": "YouTube Shorts",
+      "handle": "@offdutybrewer",
+      "url": "https://www.youtube.com/@offdutybrewer/shorts",
+      "icon": "youtube"
+    },
+    {
+      "name": "Threads",
+      "handle": "@offdutybrewer",
+      "url": "https://www.threads.net/@offdutybrewer",
+      "icon": "threads"
+    }
+  ],
+  "tools": [
+    {
+      "title": "Espresso Dial-In Log",
+      "subtitle": "Catat rasio, grind size, & waktu ekstraksi",
+      "url": "https://tgars-ux.github.io/espresso-dial-in-log/",
+      "badge": "Web App",
+      "icon": "dial"
+    }
+  ],
+  "gear": [
+    {
+      "title": "Home Espresso Machine",
+      "subtitle": "Starter setup untuk latihan espresso & steaming susu",
+      "tag": "Shopee",
+      "url": "#"
+    },
+    {
+      "title": "Burr Coffee Grinder",
+      "subtitle": "Konsisten untuk espresso hingga manual brew",
+      "tag": "Shopee",
+      "url": "#"
+    },
+    {
+      "title": "Stovetop Moka Pot",
+      "subtitle": "Kopi pekat klasik tanpa mesin espresso",
+      "tag": "Shopee",
+      "url": "#"
+    },
+    {
+      "title": "V60 Pour-Over Kit",
+      "subtitle": "Dripper, server, & paper filter harian",
+      "tag": "Shopee",
+      "url": "#"
+    }
+  ],
+  "footer": {
+    "text": "© 2026 @offdutybrewer"
+  }
+}
